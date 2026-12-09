@@ -41,4 +41,4 @@ Disallow: /admin/
 Disallow: /api/
 Disallow: /search?
 
-Sitemap: https://loakeonhatrang-ai.github.io/sitemap.xml
+Sitemap: https://slotlyvn.github.io/sitemap.xml
